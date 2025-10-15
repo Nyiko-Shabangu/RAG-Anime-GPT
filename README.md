@@ -42,7 +42,11 @@ This project demonstrates advanced AI engineering skills by implementing a compl
 
 ## 📸 Screenshot
 
-![Anime Discovery AI Screenshot](https://via.placeholder.com/800x400.png?text=Anime+Discovery+AI+Screenshot)
+<img width="1909" height="867" alt="image" src="https://github.com/user-attachments/assets/da1a2d82-ff75-4382-bd14-0914055eec16" />
+<img width="1915" height="879" alt="image" src="https://github.com/user-attachments/assets/8bee3588-31c4-45a3-a833-4171784d1bb5" />
+
+
+
 
 ## 🚀 Key Features
 
