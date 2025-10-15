@@ -1,0 +1,10 @@
+langchain
+langchain-ollama
+langchain-chroma
+pandas
+jikan4snek
+streamlit
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
